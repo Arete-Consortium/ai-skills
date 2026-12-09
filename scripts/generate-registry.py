@@ -34,7 +34,7 @@ def _build_registry(manifests):
     agents = {}
     workflows = []
 
-    for m in manifests:
+    for m in sorted(manifests, key=lambda item: item["skill_id"]):
         if m["type"] == "persona":
             cat = m["category"]
             entry = {

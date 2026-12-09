@@ -24,6 +24,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Regenerated the catalog and corrected repository identity and visible counts.
 
 ### Fixed
+- Catalog generation sorts manifests independently of filesystem enumeration order.
+- CI installs pytest before running installer integration tests in the eval job.
 - Skill validation now handles BSD/macOS frontmatter extraction and recognizes
   nested eval fixture directories as supporting resources.
 - Escaped quotes in the security hook's protected-config pattern so the hook
