@@ -133,7 +133,7 @@ def _build_registry(manifests):
 
     registry = {
         "schema_version": "1.0.0",
-        "repository": "AreteDriver/ai-skills",
+        "repository": "Arete-Consortium/ai-skills",
         "personas": personas,
         "agents": agents,
         "workflows": workflows,
