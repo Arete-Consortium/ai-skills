@@ -34,7 +34,7 @@ def _build_registry(manifests):
     agents = {}
     workflows = []
 
-    for m in manifests:
+    for m in sorted(manifests, key=lambda item: item["skill_id"]):
         if m["type"] == "persona":
             cat = m["category"]
             entry = {
@@ -133,7 +133,7 @@ def _build_registry(manifests):
 
     registry = {
         "schema_version": "1.0.0",
-        "repository": "AreteDriver/ai-skills",
+        "repository": "Arete-Consortium/ai-skills",
         "personas": personas,
         "agents": agents,
         "workflows": workflows,

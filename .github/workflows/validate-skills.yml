@@ -52,8 +52,8 @@ jobs:
       - name: Install test dependencies
         run: pip install pyyaml pytest
 
-      - name: Run catalog drift tests
-        run: python3 -m pytest tests/test_catalog_drift.py -v --tb=short
+      - name: Run catalog and hook regression tests
+        run: python3 -m pytest tests/test_catalog_drift.py tests/test_audit_hook.py -v --tb=short
 
       - name: Verify generated output freshness
         run: |
@@ -83,7 +83,7 @@ jobs:
           python-version: "3.x"
 
       - name: Install dependencies
-        run: pip install pyyaml
+        run: pip install pyyaml pytest
 
       - name: Run evals on all skills (golden)
         run: python3 scripts/run-evals.py --all --report
